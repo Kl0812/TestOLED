@@ -1,0 +1,4106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>create</class>
+ <widget class="QDialog" name="create">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1280</width>
+    <height>760</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1280</width>
+     <height>720</height>
+    </rect>
+   </property>
+   <property name="currentIndex">
+    <number>1</number>
+   </property>
+   <widget class="QWidget" name="init">
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>30</y>
+       <width>200</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>14</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>欢迎新建屏</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>70</y>
+       <width>211</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>请选择需要新建的内容:</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="chkPanel">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>110</y>
+       <width>161</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Panel（默认）</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="checked">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="chkI2C">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>150</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>I2C</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="chkSPI">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>190</y>
+       <width>121</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>SPI</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="chkMIPI">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>230</y>
+       <width>121</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>MIPI</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="chkIO">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>270</y>
+       <width>121</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IO（默认）</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="panel">
+    <widget class="QGroupBox" name="GBAuxParam">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>420</y>
+       <width>1211</width>
+       <height>190</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>辅助参数</string>
+     </property>
+     <widget class="QLabel" name="label_118">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>30</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>屏幕物理宽度</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="LEPhysicalWidth">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>30</y>
+        <width>80</width>
+        <height>31</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_119">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>70</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>屏幕物理高度</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="LEPhysicalHeight">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>70</y>
+        <width>80</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_151">
+      <property name="geometry">
+       <rect>
+        <x>234</x>
+        <y>30</y>
+        <width>40</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>mm</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_152">
+      <property name="geometry">
+       <rect>
+        <x>234</x>
+        <y>70</y>
+        <width>40</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>mm</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_121">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>110</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>屏幕配置端口</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbConfigPort">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>110</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>选择被测屏的配置端口</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="currentIndex">
+       <number>1</number>
+      </property>
+      <item>
+       <property name="text">
+        <string>I2C</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>MIPI</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>SPI</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>QSPI</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>不配置</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_178">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>150</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>屏幕视频端口</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbVideoPort">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>150</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>选择被测屏的视频端口</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <item>
+       <property name="text">
+        <string>MIPI</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>QSPI</string>
+       </property>
+      </item>
+     </widget>
+    </widget>
+    <widget class="QGroupBox" name="GBDisplayParam">
+     <property name="geometry">
+      <rect>
+       <x>470</x>
+       <y>90</y>
+       <width>770</width>
+       <height>310</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>显示参数</string>
+     </property>
+     <widget class="QLabel" name="label_124">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>70</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>hActive</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="text">
+       <string>水平显示像素</string>
+      </property>
+      <property name="wordWrap">
+       <bool>false</bool>
+      </property>
+      <property name="openExternalLinks">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_125">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>70</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>vActive</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="text">
+       <string>垂直显示像素</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_126">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>110</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>hFront Porch</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="text">
+       <string>水平前廊宽度</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_127">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>150</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>hSync Len</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="text">
+       <string>水平同步宽度</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_128">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>190</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>hBack Porch</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="text">
+       <string>水平后廊宽度</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_129">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>110</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>vFront Porch</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="text">
+       <string>垂直前廊宽度</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_130">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>150</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>vSync Len</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="text">
+       <string>垂直同步宽度</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_131">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>190</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>vBack Porch</string>
+      </property>
+      <property name="toolTipDuration">
+       <number>3000</number>
+      </property>
+      <property name="text">
+       <string>垂直后廊宽度</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_132">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>230</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>水平同步信号</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_133">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>230</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>垂直同步信号</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_134">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>270</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>数据使能信号</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_135">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>270</y>
+        <width>100</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>像素时钟信号</string>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxHActive">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>70</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>9999</number>
+      </property>
+      <property name="value">
+       <number>1024</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxVActive">
+      <property name="geometry">
+       <rect>
+        <x>540</x>
+        <y>70</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>9999</number>
+      </property>
+      <property name="value">
+       <number>768</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxHFPorch">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>110</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>255</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxHsyncLen">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>150</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>255</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxHBPorch">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>190</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>255</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxVFPorch">
+      <property name="geometry">
+       <rect>
+        <x>540</x>
+        <y>110</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>255</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxVsyncLen">
+      <property name="geometry">
+       <rect>
+        <x>540</x>
+        <y>150</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>255</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxVBPorch">
+      <property name="geometry">
+       <rect>
+        <x>540</x>
+        <y>190</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>255</number>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_158">
+      <property name="geometry">
+       <rect>
+        <x>224</x>
+        <y>70</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>P</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_159">
+      <property name="geometry">
+       <rect>
+        <x>224</x>
+        <y>190</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>P</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_160">
+      <property name="geometry">
+       <rect>
+        <x>224</x>
+        <y>110</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>P</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_161">
+      <property name="geometry">
+       <rect>
+        <x>614</x>
+        <y>70</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>P</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_162">
+      <property name="geometry">
+       <rect>
+        <x>614</x>
+        <y>110</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>L</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_163">
+      <property name="geometry">
+       <rect>
+        <x>224</x>
+        <y>150</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>P</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_164">
+      <property name="geometry">
+       <rect>
+        <x>614</x>
+        <y>150</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>L</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_165">
+      <property name="geometry">
+       <rect>
+        <x>614</x>
+        <y>190</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>L</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbHSActive">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>230</y>
+        <width>100</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>低电平</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>高电平</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbDEActive">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>270</y>
+        <width>100</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>低电平</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>高电平</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbVSActive">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>540</x>
+        <y>230</y>
+        <width>100</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>低电平</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>高电平</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbPCActive">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>540</x>
+        <y>270</y>
+        <width>100</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>低电平</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>高电平</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_120">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>30</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>显示刷新率</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_153">
+      <property name="geometry">
+       <rect>
+        <x>224</x>
+        <y>30</y>
+        <width>30</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Hz</string>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxFPS">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>30</y>
+        <width>70</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>255</number>
+      </property>
+      <property name="value">
+       <number>60</number>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QLabel" name="label_122">
+     <property name="geometry">
+      <rect>
+       <x>730</x>
+       <y>50</y>
+       <width>100</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>驱动程序</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_123">
+     <property name="geometry">
+      <rect>
+       <x>44</x>
+       <y>50</y>
+       <width>100</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>屏幕名称</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="CBModeSPI_10">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>840</x>
+       <y>50</y>
+       <width>400</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <item>
+      <property name="text">
+       <string>通用驱动</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>130微屏专用驱动</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLineEdit" name="txtPanelName">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>50</y>
+       <width>540</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QGroupBox" name="GBControlSequence">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>90</y>
+       <width>430</width>
+       <height>310</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="title">
+      <string>控制时序</string>
+     </property>
+     <widget class="QLabel" name="label_112">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>30</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>送出复位信号后的延迟时间</string>
+      </property>
+      <property name="text">
+       <string>复位延迟</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_113">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>70</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>显示延迟</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_114">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>110</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>接收延迟</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_115">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>150</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>初始化延迟</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_116">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>190</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>消隐延迟</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_117">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>230</y>
+        <width>120</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>关闭延迟</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_146">
+      <property name="geometry">
+       <rect>
+        <x>234</x>
+        <y>30</y>
+        <width>40</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>ms</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_147">
+      <property name="geometry">
+       <rect>
+        <x>234</x>
+        <y>70</y>
+        <width>40</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>ms</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_148">
+      <property name="geometry">
+       <rect>
+        <x>234</x>
+        <y>110</y>
+        <width>40</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>ms</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_149">
+      <property name="geometry">
+       <rect>
+        <x>234</x>
+        <y>150</y>
+        <width>40</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>ms</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_145">
+      <property name="geometry">
+       <rect>
+        <x>234</x>
+        <y>190</y>
+        <width>40</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>ms</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_150">
+      <property name="geometry">
+       <rect>
+        <x>234</x>
+        <y>230</y>
+        <width>40</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>ms</string>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxResetDelay">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>30</y>
+        <width>80</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="maximum">
+       <number>999</number>
+      </property>
+      <property name="value">
+       <number>20</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxEnableDelay">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>70</y>
+        <width>80</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>999</number>
+      </property>
+      <property name="value">
+       <number>20</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxPrepareDelay">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>110</y>
+        <width>80</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>999</number>
+      </property>
+      <property name="value">
+       <number>20</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxInitDelay">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>150</y>
+        <width>80</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>999</number>
+      </property>
+      <property name="value">
+       <number>20</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxUnprepareDelay">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>190</y>
+        <width>80</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>999</number>
+      </property>
+      <property name="value">
+       <number>20</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="sbxDisableDelay">
+      <property name="geometry">
+       <rect>
+        <x>150</x>
+        <y>230</y>
+        <width>80</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>999</number>
+      </property>
+      <property name="value">
+       <number>20</number>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="I2C">
+    <widget class="QGroupBox" name="groupBoxI2C">
+     <property name="geometry">
+      <rect>
+       <x>300</x>
+       <y>50</y>
+       <width>591</width>
+       <height>570</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>I2C</string>
+     </property>
+     <widget class="QLabel" name="label_137">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>150</y>
+        <width>120</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>显示屏地址</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="txtI2C_DevAddress">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>420</x>
+        <y>150</y>
+        <width>90</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="readOnly">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_17">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>150</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>地址位数</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_18">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>180</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>总线速度</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_22">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>360</y>
+        <width>120</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>I2C上电指令</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_23">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>360</y>
+        <width>120</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>I2C下电指令</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_19">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>210</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>复位显示屏</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_20">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>270</y>
+        <width>100</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>屏显示指令</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="txtI2C_Init">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>390</y>
+        <width>281</width>
+        <height>91</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="txtI2C_Exit">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>390</y>
+        <width>281</width>
+        <height>91</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbI2C_AddressMode">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>150</y>
+        <width>100</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>7</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>10</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbI2C_Speed">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>180</y>
+        <width>100</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>100</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>400</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>1000</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_16">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>90</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>I2C_SDA</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbI2C_SDA">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>90</y>
+        <width>390</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>GPIO1-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A2-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A3-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A2-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A5-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B4-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B5-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B6-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GOIP3-B7-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C1-d</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_15">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>60</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>端口选择</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_136">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>120</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>I2C_SCL</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbI2C_Port">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>60</y>
+        <width>390</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="currentIndex">
+       <number>2</number>
+      </property>
+      <item>
+       <property name="text">
+        <string>PORT-I2C3-M0</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>PORT-I2C6-M0</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>PORT-I2C8-M4</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO-I2C</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbI2C_SCL">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>120</y>
+        <width>390</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>GPIO1-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A2-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A3-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A2-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A5-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B4-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B5-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B6-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GOIP3-B7-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C1-d</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QPlainTextEdit" name="txtI2C_Reset">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>210</y>
+        <width>390</width>
+        <height>51</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="txtI2C_Show">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>270</y>
+        <width>390</width>
+        <height>51</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnI2C_InitEdit">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>230</x>
+        <y>360</y>
+        <width>61</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>编辑</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnI2C_ExitEdit">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>520</x>
+        <y>360</y>
+        <width>61</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>编辑</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="SPI">
+    <widget class="QGroupBox" name="groupBoxSPI">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>50</y>
+       <width>591</width>
+       <height>570</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>SPI</string>
+     </property>
+     <widget class="QLabel" name="label_36">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>360</y>
+        <width>120</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>SPI下电指令</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="txtSPI_Exit">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>390</y>
+        <width>280</width>
+        <height>90</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_33">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>270</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>屏显示指令</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_32">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>210</y>
+        <width>120</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>复位显示屏</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_31">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>150</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>工作模式</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_35">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>360</y>
+        <width>120</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>SPI上电指令</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_29">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>120</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>数据字长</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="txtSPI_Init">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>390</y>
+        <width>280</width>
+        <height>90</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_ClockMode">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>150</y>
+        <width>170</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <property name="toolTip">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mode0: CPOL=0，CPHA=0&lt;/p&gt;&lt;p&gt;Mode1: CPOL=0，CPHA=1&lt;/p&gt;&lt;p&gt;Mode2: CPOL=1，CPHA=0&lt;/p&gt;&lt;p&gt;Mode3: CPOL=1，CPHA=1&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>CPOL=0, CPHA=0</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>CPOL=0, CPHA=1</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>CPOL=1, CPHA=0</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>CPOL=1, CPHA=1</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_Width">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>120</y>
+        <width>170</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <property name="currentIndex">
+       <number>1</number>
+      </property>
+      <item>
+       <property name="text">
+        <string>8bits</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>9bits</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>10bits</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>11bits</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>12bits</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>13bits</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>14bits</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>15bits</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>16bits</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_Speed">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>180</y>
+        <width>170</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>100kbps</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>200kbps</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>500kbps</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>1Mbps</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>10Mbps</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>自定义</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLineEdit" name="txtSPI_Speed">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>180</y>
+        <width>60</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="readOnly">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_144">
+      <property name="geometry">
+       <rect>
+        <x>370</x>
+        <y>180</y>
+        <width>41</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>kbps</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_Port">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>30</y>
+        <width>170</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>PORT-SPI1-M2</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO-SPI</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO-QSPI</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_141">
+      <property name="geometry">
+       <rect>
+        <x>320</x>
+        <y>30</y>
+        <width>80</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>端口选择</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_140">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>90</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>SPI_SCLK</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_139">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>60</y>
+        <width>100</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>SPI_MOSI</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_SCLK">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>90</y>
+        <width>170</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>GPIO1-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A2-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A3-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A2-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A5-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B4-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B5-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B6-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GOIP3-B7-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C1-d</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_MOSI">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>60</y>
+        <width>170</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>GPIO1-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A2-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A3-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A2-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A5-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B4-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B5-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B6-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GOIP3-B7-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C1-d</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_142">
+      <property name="geometry">
+       <rect>
+        <x>320</x>
+        <y>60</y>
+        <width>80</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>SPI_MISO</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_143">
+      <property name="geometry">
+       <rect>
+        <x>320</x>
+        <y>90</y>
+        <width>80</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>SPI_CS</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_MISO">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>60</y>
+        <width>170</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>未使用</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A2-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A3-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A2-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A5-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B4-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B5-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B6-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GOIP3-B7-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C1-d</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_CS">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>90</y>
+        <width>170</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>GPIO1-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A2-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A3-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO1-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A2-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A4-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-A5-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B1-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B3-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B4-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B5-u</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-B6-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GOIP3-B7-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C0-d</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>GPIO3-C1-d</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_30">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>180</y>
+        <width>120</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>总线速度</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_28">
+      <property name="geometry">
+       <rect>
+        <x>320</x>
+        <y>120</y>
+        <width>80</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>数据字序</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="txtSPI_Reset">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>210</y>
+        <width>390</width>
+        <height>51</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="txtSPI_Show">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>270</y>
+        <width>390</width>
+        <height>51</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSPI_InitEdit">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>230</x>
+        <y>360</y>
+        <width>61</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>编辑</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSPI_ExitEdit">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>520</x>
+        <y>360</y>
+        <width>61</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>编辑</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_177">
+      <property name="geometry">
+       <rect>
+        <x>320</x>
+        <y>150</y>
+        <width>80</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>发送位序</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_WordOrder">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>120</y>
+        <width>170</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>小端格式</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>大端格式</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="cmbSPI_BitOrder">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>150</y>
+        <width>170</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>MSB</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>LSB</string>
+       </property>
+      </item>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="MIPI">
+    <widget class="QLabel" name="label_102">
+     <property name="geometry">
+      <rect>
+       <x>272</x>
+       <y>110</y>
+       <width>40</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>kHz</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btnMIPI_ExportPPS">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>1180</x>
+       <y>490</y>
+       <width>60</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>导出</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_45">
+     <property name="geometry">
+      <rect>
+       <x>330</x>
+       <y>110</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="toolTip">
+      <string>dsi,lane</string>
+     </property>
+     <property name="text">
+      <string>Lane速率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_46">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>310</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="toolTip">
+      <string>slice-width</string>
+     </property>
+     <property name="toolTipDuration">
+      <number>3000</number>
+     </property>
+     <property name="text">
+      <string>切片宽度</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="cmbMIPI_Lanes">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>80</y>
+       <width>60</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <item>
+      <property name="text">
+       <string>1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>2</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>3</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>4</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>5</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>6</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>7</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>8</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLineEdit" name="txtDSC_Minor">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>430</x>
+       <y>340</y>
+       <width>110</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_49">
+     <property name="geometry">
+      <rect>
+       <x>330</x>
+       <y>340</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="toolTip">
+      <string>version-minor</string>
+     </property>
+     <property name="toolTipDuration">
+      <number>3000</number>
+     </property>
+     <property name="text">
+      <string>次版本号</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_41">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>140</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>总线格式</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_109">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>370</y>
+       <width>100</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>复位显示屏</string>
+     </property>
+    </widget>
+    <widget class="QPlainTextEdit" name="txtMIPI_Init">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>630</x>
+       <y>80</y>
+       <width>610</width>
+       <height>280</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_39">
+     <property name="geometry">
+      <rect>
+       <x>330</x>
+       <y>50</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>端口选择</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_111">
+     <property name="geometry">
+      <rect>
+       <x>630</x>
+       <y>50</y>
+       <width>300</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>MIPI上电初始化序列</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_110">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>340</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="toolTip">
+      <string>version-major</string>
+     </property>
+     <property name="toolTipDuration">
+      <number>3000</number>
+     </property>
+     <property name="text">
+      <string>主版本号</string>
+     </property>
+    </widget>
+    <widget class="QPlainTextEdit" name="txtMIPI_PPS">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>630</x>
+       <y>520</y>
+       <width>610</width>
+       <height>94</height>
+      </rect>
+     </property>
+     <property name="plainText">
+      <string>12 00 00 89 10 80 05 a0 0a 00 05 a0 05 00 05 00 02 00 03 58 00 20 C6 37 00 0D 00 0F 00 11 00 08 18 00 10 F0 03 0C 20 00 06 0B 0B 33 0e 1c 2a 38 46 54 62 69 70 77 79 7b 7d 7e 01 02 01 00 09 40 09 be 19 fc 19 fa 19 f8 1a 38 1a 78 1a b6 2a f6 2b 34 2b 74 3b 74 6b f4 00 00 00 00 5A A5
+</string>
+     </property>
+    </widget>
+    <widget class="QPlainTextEdit" name="txtMIPI_Show">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>430</y>
+       <width>390</width>
+       <height>51</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QPlainTextEdit" name="txtMIPI_Exit">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>630</x>
+       <y>400</y>
+       <width>610</width>
+       <height>80</height>
+      </rect>
+     </property>
+     <property name="plainText">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtMIPI_LaneRate">
+     <property name="enabled">
+      <bool>false</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>440</x>
+       <y>110</y>
+       <width>120</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_108">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>430</y>
+       <width>100</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>屏显示指令</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="ckbMIPI_UseDSC">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>280</y>
+       <width>141</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>启用DSC功能</string>
+     </property>
+     <property name="checked">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="cmbMIPI_Port">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>440</x>
+       <y>50</y>
+       <width>170</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <item>
+      <property name="text">
+       <string>MIPI-DSI0</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>MIPI-DSI1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Dual DSI</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLineEdit" name="txtMIPI_PixelClock">
+     <property name="enabled">
+      <bool>false</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>110</y>
+       <width>120</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QPlainTextEdit" name="txtMIPI_Reset">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>370</y>
+       <width>390</width>
+       <height>51</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtDSC_Major">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>340</y>
+       <width>110</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_48">
+     <property name="geometry">
+      <rect>
+       <x>330</x>
+       <y>310</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="toolTip">
+      <string>slice-height</string>
+     </property>
+     <property name="toolTipDuration">
+      <number>3000</number>
+     </property>
+     <property name="text">
+      <string>切片高度</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_42">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>170</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>工作模式</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btnMIPI_ImportPPS">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>1110</x>
+       <y>490</y>
+       <width>60</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>导入</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_103">
+     <property name="geometry">
+      <rect>
+       <x>562</x>
+       <y>110</y>
+       <width>40</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>kHz</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_43">
+     <property name="geometry">
+      <rect>
+       <x>630</x>
+       <y>370</y>
+       <width>300</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>MIPI下电初始化序列</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_44">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>110</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="toolTip">
+      <string>clock-frequency</string>
+     </property>
+     <property name="toolTipDuration">
+      <number>3000</number>
+     </property>
+     <property name="text">
+      <string>像素频率</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtDSC_SliceHigth">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>430</x>
+       <y>310</y>
+       <width>110</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btnMIPI_ExitEdit">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>1180</x>
+       <y>370</y>
+       <width>60</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>编辑</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtDSC_SliceWidth">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>310</y>
+       <width>110</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_47">
+     <property name="geometry">
+      <rect>
+       <x>630</x>
+       <y>490</y>
+       <width>171</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>PPS参数表</string>
+     </property>
+    </widget>
+    <widget class="QScrollArea" name="scaMIPI_Mode">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>170</y>
+       <width>460</width>
+       <height>100</height>
+      </rect>
+     </property>
+     <property name="verticalScrollBarPolicy">
+      <enum>Qt::ScrollBarAlwaysOn</enum>
+     </property>
+     <property name="horizontalScrollBarPolicy">
+      <enum>Qt::ScrollBarAlwaysOff</enum>
+     </property>
+     <property name="widgetResizable">
+      <bool>false</bool>
+     </property>
+     <widget class="QWidget" name="scrollAreaWidgetContents_2">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>438</width>
+        <height>400</height>
+       </rect>
+      </property>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_2">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>10</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VIDEO</string>
+       </property>
+       <property name="checked">
+        <bool>true</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_3">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>40</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VIDEO_BURST</string>
+       </property>
+       <property name="checked">
+        <bool>true</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_4">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>340</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_LPM</string>
+       </property>
+       <property name="checked">
+        <bool>true</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_5">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>280</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_EOT_PACKET</string>
+       </property>
+       <property name="checked">
+        <bool>true</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_6">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>310</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_CLOCK_NON_CONTINUOUS</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_7">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>70</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VIDEO_SYNC_PULSE</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_8">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>100</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VIDEO_AUTO_VERT</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_9">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>130</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VIDEO_HSE</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_10">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>190</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VIDEO_HBP</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_11">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>220</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VIDEO_HSA</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_12">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>250</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VSYNC_FLUSH</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QCheckBox" name="ckbMIPI_Enable_13">
+       <property name="enabled">
+        <bool>true</bool>
+       </property>
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>160</y>
+         <width>400</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MIPI_DSI_MODE_VIDEO_HFP</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QPushButton" name="btnMIPI_InitEdit">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>1180</x>
+       <y>50</y>
+       <width>60</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>编辑</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="cmbMIPI_BusFormat">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>140</y>
+       <width>460</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <item>
+      <property name="text">
+       <string>MIPI_DSI_FMT_RGB888</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>MIPI_DSI_FMT_RGB666</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>MIPI_DSI_FMT_RGB666_PACKED</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>MIPI_DSI_FMT_RGB565</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QCheckBox" name="ckbMIPI_PortSwap">
+     <property name="enabled">
+      <bool>false</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>330</x>
+       <y>80</y>
+       <width>141</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>端口交换</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_40">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>80</y>
+       <width>90</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通道数量</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="IO">
+    <widget class="QGroupBox" name="groupBox">
+     <property name="geometry">
+      <rect>
+       <x>300</x>
+       <y>60</y>
+       <width>640</width>
+       <height>300</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>输出控制</string>
+     </property>
+     <widget class="QTableWidget" name="tblwOutput">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>30</y>
+        <width>620</width>
+        <height>230</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
+      <property name="selectionBehavior">
+       <enum>QAbstractItemView::SelectRows</enum>
+      </property>
+      <attribute name="horizontalHeaderMinimumSectionSize">
+       <number>39</number>
+      </attribute>
+      <attribute name="horizontalHeaderDefaultSectionSize">
+       <number>120</number>
+      </attribute>
+      <attribute name="verticalHeaderVisible">
+       <bool>false</bool>
+      </attribute>
+      <attribute name="verticalHeaderMinimumSectionSize">
+       <number>24</number>
+      </attribute>
+      <attribute name="verticalHeaderDefaultSectionSize">
+       <number>24</number>
+      </attribute>
+      <column>
+       <property name="text">
+        <string>序号</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>CPU引脚</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>引脚名称</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>输出电平</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>延时(ms)</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>引脚编号</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+     </widget>
+     <widget class="QPushButton" name="btnOutput_Add">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>270</y>
+        <width>24</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>+</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnOutput_Remove">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>270</y>
+        <width>24</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>-</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnOutput_Up">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>576</x>
+        <y>270</y>
+        <width>24</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>↑</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnOutput_Down">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>606</x>
+        <y>270</y>
+        <width>24</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>↓</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QGroupBox" name="groupBox_3">
+     <property name="geometry">
+      <rect>
+       <x>300</x>
+       <y>380</y>
+       <width>640</width>
+       <height>250</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>输入监测</string>
+     </property>
+     <widget class="QTableWidget" name="tblwInput">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>30</y>
+        <width>620</width>
+        <height>180</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
+      <property name="selectionBehavior">
+       <enum>QAbstractItemView::SelectRows</enum>
+      </property>
+      <attribute name="horizontalHeaderDefaultSectionSize">
+       <number>120</number>
+      </attribute>
+      <attribute name="verticalHeaderVisible">
+       <bool>false</bool>
+      </attribute>
+      <attribute name="verticalHeaderMinimumSectionSize">
+       <number>24</number>
+      </attribute>
+      <attribute name="verticalHeaderDefaultSectionSize">
+       <number>24</number>
+      </attribute>
+      <column>
+       <property name="text">
+        <string>序号</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>CPU引脚</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>引脚名称</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>当前状态</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>引脚编号</string>
+       </property>
+       <property name="textAlignment">
+        <set>AlignCenter</set>
+       </property>
+      </column>
+     </widget>
+     <widget class="QPushButton" name="btnInput_Add">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>220</y>
+        <width>24</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>+</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnInput_Remove">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>220</y>
+        <width>24</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>-</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnInput_Up">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>576</x>
+        <y>220</y>
+        <width>24</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>↑</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnInput_Down">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>606</x>
+        <y>220</y>
+        <width>24</width>
+        <height>24</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>↓</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="finish">
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>50</y>
+       <width>640</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>14</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>已新建屏幕。点击完成保存文件，并在主窗口打开新建屏。</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="btnPrevious">
+   <property name="geometry">
+    <rect>
+     <x>120</x>
+     <y>720</y>
+     <width>89</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>上一步</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnNext">
+   <property name="geometry">
+    <rect>
+     <x>1170</x>
+     <y>720</y>
+     <width>89</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>下一步</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnCancel">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>720</y>
+     <width>89</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>取消</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

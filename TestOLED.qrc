@@ -1,0 +1,37 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/Show.png</file>
+        <file>image/blue.png</file>
+        <file>image/grey.png</file>
+        <file>image/green.png</file>
+        <file>image/red.png</file>
+        <file>image/yellow.png</file>
+        <file>image/Connect.png</file>
+        <file>image/Test.png</file>
+        <file>image/Gamma.png</file>
+        <file>image/PowerOff.png</file>
+        <file>image/Init.png</file>
+        <file>image/Open.png</file>
+        <file>image/Information.png</file>
+        <file>image/Capture.png</file>
+        <file>image/PowerOn.png</file>
+        <file>image/Videos.png</file>
+        <file>image/pause.ico</file>
+        <file>image/Pictures.png</file>
+        <file>image/play stop.ico</file>
+        <file>image/play.ico</file>
+        <file>image/Process Viewer.png</file>
+        <file>image/reset.png</file>
+        <file>image/save as.ico</file>
+        <file>image/save.ico</file>
+        <file>image/Normal.png</file>
+        <file>image/Hide.png</file>
+        <file>style/testoled.css</file>
+        <file>image/Config.png</file>
+        <file>image/bist.jpg</file>
+        <file>image/Trash.png</file>
+        <file>qt.conf</file>
+        <file>image/TestOLED.ico</file>
+        <file>image/logo.bmp</file>
+    </qresource>
+</RCC>

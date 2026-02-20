@@ -1,0 +1,44 @@
+# ===== Qt Creator user-specific files =====
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.autosave
+
+# ===== Build output folders (Qt Creator commonly uses build-xxxx) =====
+build-*/
+*/build-*/
+debug/
+release/
+
+# ===== CMake generated files =====
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# ===== Qt / moc / rcc / ui generated files =====
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# ===== Object / binary / libraries =====
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+*.app
+
+# ===== Logs / temp =====
+*.log
+*.tmp
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db

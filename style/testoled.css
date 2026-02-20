@@ -1,0 +1,141 @@
+﻿QToolTip {
+  color: black;
+  background-color: #ffd86e;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+QTableWidget#tblwOutput{
+  alternate-background-color: rgb(135, 206, 235);
+  selection-background-color: rgb(255, 255, 127);                    /* 选中行背景色 */
+  selection-color: rgb(0, 0, 0);
+}
+
+QTableWidget#tblwOutput::item:!active {
+  selection-background-color: rgb(255, 255, 127);                    /* 失去焦点时保持背景色 */
+  selection-color: rgb(0, 0, 0);
+}
+
+QTableWidget#tblwInput{
+  alternate-background-color: rgb(135, 206, 235);
+  selection-background-color: rgb(255, 255, 127);
+  selection-color: rgb(0, 0, 0);
+}
+
+QTableWidget#tblwInput::item:!active {
+  selection-background-color: rgb(255, 255, 127);
+  selection-color: rgb(0, 0, 0);
+}
+
+QTableWidget#tblwPPS{
+  alternate-background-color: rgb(135, 206, 235);
+}
+
+QTableWidget#tblwPPS_Bit{
+  alternate-background-color: rgb(135, 206, 235);
+}
+
+/*
+QTabBar::tab:selected, QTabBar::tab:last:selected {
+  background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #11124B, stop:1 #336699);
+}
+
+QTabBar::tab:hover {
+  background-color:qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #758385, stop: 0.5 #122C39, stop: 1.0 #0E7788);
+}
+
+
+*{
+  background-color: rgb(135, 206, 235);
+}
+
+QMainWindow {
+  background-color: rgb(135, 206, 235);
+}
+
+QTextEdit {
+  background-color: white;
+}
+
+QLineEdit {
+  background-color: white;
+}
+
+QPushButton#btnConnect {
+  background-color: rgb(135, 206, 235);
+}
+
+QPushButton#btnDisConnect {
+  background-color: rgb(135, 206, 235);
+}
+
+QFrame#frmTop{
+  background-color: rgb(204, 204, 255);
+}
+
+QLabel#lblLedName_99 {
+  background-color: rgb(204, 204, 255);
+}
+
+QLabel#lblLedName_0 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_1 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_2 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_3 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_4 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_5 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_6 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_7 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_8 {
+  background-color: rgb(204, 204, 255);
+}
+QLabel#lblLedName_9 {
+  background-color: rgb(204, 204, 255);
+}
+
+QLabel#lblLedName_10 {
+  background-color: rgb(204, 204, 255);
+}
+
+QLabel#lable1_1_1 {
+  background-color: rgb(230, 230, 230);
+}
+
+QLabel#lable1_1_2 {
+  background-color: rgb(230, 230, 230);
+}
+
+QLabel#lable1_2_1 {
+  background-color: rgb(230, 230, 230);
+}
+
+QLabel#lable1_2_2 {
+  background-color: rgb(230, 230, 230);
+}
+
+QLabel#lable1_4_1 {
+  background-color: rgb(230, 230, 230);
+}
+
+QTableWidget#tblwInfo{
+  background-color: rgb(220, 245, 255);
+}
+QTableWidget#tblwNBP{
+  background-color: rgb(220, 245, 255);
+}
+*/
